@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week Card Support</title>
+<style>
+  body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 0 auto; padding: 24px 20px 48px; color: #1C2949; line-height: 1.65; background: #fff; }
+  h1 { font-size: 1.5em; color: #1C2949; background: #F8E9C4; padding: 18px 22px 16px 30px; border-bottom: 5px solid #B0231C; clip-path: polygon(22px 0, 100% 0, 100% 100%, 0 100%, 0 22px); }
+  h2 { font-size: 1.1em; margin-top: 28px; color: #B0231C; }
+  .muted { color: #5A4C2C; font-size: 0.92em; }
+  td, th { text-align: left; padding: 6px 16px 6px 0; border-bottom: 1px solid #CDB377; vertical-align: top; }
+  a { color: #0E5A5F; }
+</style>
+</head>
+<body>
+<h1>Week Card Support</h1>
+<p class="muted">Work hours and pay for people paid by the hour</p>
+<h2>Typing times</h2>
+<table>
+<tr><th>Type</th><th>You get</th></tr>
+<tr><td>830</td><td>8:30, and the next box opens</td></tr>
+<tr><td>5, Next</td><td>5:00</td></tr>
+<tr><td>1230</td><td>12:30</td></tr>
+<tr><td>100, Next (or 1, 00)</td><td>1:00. The app waits, because 100 could still become 10:05.</td></tr>
+<tr><td>130, Next</td><td>1:30. The app waits, because 130 could still become 13:05.</td></tr>
+<tr><td>1500</td><td>3:00 PM. 24-hour times are understood too.</td></tr>
+<tr><td>1730</td><td>5:30 PM</td></tr>
+<tr><td>Next on an empty In</td><td>Skips a day off</td></tr>
+</table>
+<p>AM or PM is picked for you. The AM/PM key changes the time you just typed. When an Out time could be either, such as 8:00 after an In of 7:00 AM, the day shows “AM/PM?” until you pick one: press the AM/PM key, or tap the hours of that day. After a few days like it, the app knows. The curved arrow undoes the last change.</p>
+<h2>Night shifts</h2>
+<p>If Out is earlier than In, it is read as the next morning. All of the shift counts for the day it started.</p>
+<h2>Two shifts, or clocking out for lunch</h2>
+<p>Tap the hours at the right of a day, then "Add 2nd shift".</p>
+<h2>Why does a day say Check?</h2>
+<p>Tap it to see why: a time is missing, In and Out are the same, the break is longer than the shift, two shifts overlap, or the shift is over 16 hours. Unfinished shifts are not in the total.</p>
+<h2>My rate or a rule changed</h2>
+<p>Tap the total, then “Change rate and overtime”. “From this week” uses what you changed from the week on the screen until the next time you had changed it, so a later raise stays. “Only this week” leaves the other weeks as they are.</p>
+<h2>How is overtime worked out?</h2>
+<p>By the week: hours over your limit, 40 to start with. By the day: hours over your daily limit, if you switch it on. Hours already counted for the day are not counted again for the week. Double time and seventh-day rules are not worked out.</p>
+<p>In the United States, federal law sets overtime at over 40 hours in a workweek, at 1.5 times the regular rate or more, for workers who are not exempt. States and employers can add to this. See the <a href="https://www.dol.gov/agencies/whd/overtime">US Department of Labor</a>. In other countries the rules differ, so overtime starts switched off. This is not legal advice.</p>
+<h2>My payslip is different</h2>
+<p>Check the week's first day, rounding and overtime rules under Settings. Gross pay here is before taxes and deductions. Bonuses and shift extras are not included and can change the overtime rate.</p>
+<h2>Rounding</h2>
+<p>In and Out go to the nearest 5, 6 or 15 minutes, half way up. Breaks are not rounded. Use it only if your employer does.</p>
+<h2>A raise, or a different rate for one week</h2>
+<p>When you save a new rate, choose whether it is for all weeks, from this week, or only this week.</p>
+<h2>Backup and new phones</h2>
+<p>Your hours are part of your normal iPhone backup. There is no account or sync.</p>
+<h2>Contact</h2>
+<p><a href="mailto:syrear87@gmail.com">syrear87@gmail.com</a></p>
+<p class="muted"><a href="privacy.html">Privacy Policy</a></p>
+</body>
+</html>
